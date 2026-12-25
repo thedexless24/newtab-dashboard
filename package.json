@@ -64,5 +64,13 @@
     "core-js@3.35.0": true,
     "node-sass@9.0.0": true,
     "@parcel/watcher@2.6.0": true
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "htmlparser2": "12.0.0",
+    "tmp": "0.2.7",
+    "workbox-build": {
+      "glob": "14.0.9"
+    }
   }
 }
